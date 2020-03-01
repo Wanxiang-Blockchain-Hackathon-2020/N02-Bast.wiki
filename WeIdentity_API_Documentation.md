@@ -1,0 +1,28 @@
+## Create Weid
+
+**接口描述: ** 内部创建公私钥，并链上注册WeIdentity DID， 并返回公钥、私钥以及WeIdentity DID。
+**Description: ** Create Key pairs and register WeIdentity DID on chain, the response including pubkey, privkey and WeIdentity DID.
+
+**Params:** None
+**Successful Response:** 
+```
+{
+    "result":{
+        "weId":"did:weid:101:0xd613fbc0249f2ce5088ed484fa6b7b51ecb95e24",
+        "userWeIdPublicKey":{     "publicKey":"3170902924087212850995053706205512080445198963430287429721846825598988998466716040533782467342119206581749393570668868631792331397183368695050591746049552"
+        },
+        "userWeIdPrivateKey":{"privateKey":"56535131944142184470585265117809267832190820184147955599118630324301733565588"}
+    },
+    "errorCode":0,
+    "errorMessage":"success",
+    "transactionInfo":{
+        "blockNumber":60643,
+        "transactionHash":"0xc73b7ba6af39614761423dc8fcbbbc7e5f24c82e8187bc467cf0398b4ce4330b",
+        "transactionIndex":0
+    }
+}
+```
+
+**Attention: ** The WeId in the example is "did:weid:101:0xd613fbc0249f2ce5088ed484fa6b7b51ecb95e24".
+---
+
