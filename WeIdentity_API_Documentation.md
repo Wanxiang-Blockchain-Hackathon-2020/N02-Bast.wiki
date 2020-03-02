@@ -183,7 +183,7 @@ Claim Protocol Type —— According to different business scenarios, Issuers cu
 }
 ```
 
-## 4 Credential Methods
+## 4 Credential Operations
 
 Credential —— 简称“凭证”，遵循 W3C Verifiable Credential 规范的电子凭证，可用来抽象现实世界凭证类的对象，一个Credential可以包含一个或者多个Claim。例如电子驾照，电子学历等。
 
