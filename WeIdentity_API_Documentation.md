@@ -164,3 +164,23 @@ Claim Protocol Type —— According to different business scenarios, Issuers cu
    }
 }
 ```
+
+**Successful Response:**
+
+```
+{
+   "result":{
+      "cptId":1021,
+      "cptVersion":1
+   },
+   "errorCode":0,
+   "errorMessage":"success",
+   "transactionInfo":{
+      "blockNumber":191,
+      "transactionHash":"0x93edec4a2811b084bc9f3fdcb13df7b4d11667f9eac2d47f3cba289b57d4df2c",
+      "transactionIndex":0
+   }
+}
+```
+
+
