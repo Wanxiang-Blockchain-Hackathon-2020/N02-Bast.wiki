@@ -119,3 +119,48 @@ Attention: All interface are POST Method for convenience.
 **CPT Definition:**
 
 Claim Protocol Type —— According to different business scenarios, Issuers customize Claims with different data structure, the protocol type of claim is CPT. For example, diploma template.
+
+### 3.1 Register CPT
+
+**接口描述:** 传入 WeId，Json 和其对应的私钥(可选)，链上注册CPT，返回 CPT 编号和版本。
+
+**Description:** Send WeId, privkey, and Json to register CPT on chain, return the id and the version of CPT.
+
+**Path:** /registCpt
+
+**Params:**
+
+```
+{
+   "publisher":[weId],
+   "claim":{
+      "properties":{
+         [json]
+      }
+   }
+}
+```
+
+**Example:**
+
+```
+{
+   "publisher":"did:weid:1:0xd068e4d3076c3df7e83920539db7df182ddc5a5b",
+   "claim":{
+      "properties":{
+         "id":{
+            "type":"string",
+            "description":"user weid"
+         },
+         "name":{
+            "type":"string",
+            "description":"user name"
+         },
+         "gender":{
+            "type":"string",
+            "description":"user gender"
+         }
+      }
+   }
+}
+```
