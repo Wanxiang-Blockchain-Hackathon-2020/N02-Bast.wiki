@@ -191,10 +191,77 @@ Credential —— an object linked to credential in the real world, following th
 
 ### 4.1 Create Credential
 
-**接口描述:** 
+**接口描述:** 创建电子凭证。
 
-**Description:** 
+**Description:** Create Credential
 
 **Path:** /createCredential
 
+**Params:**
 
+```
+{
+   "cptId": [cptId],
+   "issuer": [weId],
+   "claimData":{
+      [json adapting the CPT]
+   }
+}
+```
+
+**Example:**
+
+```
+{
+   "cptId":"1189",
+   "issuer":"did:weid:101:0xd613fbc0249f2ce5088ed484fa6b7b51ecb95e24",
+   "claimData":{
+      "id":"did:weid:101:0xf36fb2308d36bb94c579f568bdf670743d949deb",
+      "name":"zhangsan",
+      "gender":"F"
+   }
+}
+```
+
+**Successful Response:**
+
+```
+{
+   "result":{
+      "credential":{
+         "context":"https://github.com/WeBankFinTech/WeIdentity/blob/master/context/v1",
+         "id":"ba1a2d54-c1c7-4de3-bcc7-e0fe61dce515",
+         "cptId":1021,
+         "issuer":"did:weid:1:0xd068e4d3076c3df7e83920539db7df182ddc5a5b",
+         "issuanceDate":1583151051,
+         "expirationDate":1614255050,
+         "claim":{
+            "gender":"F",
+            "name":"zhangsan",
+            "id":"did:weid:101:0x4ab994b77d4a3bb13b9a2a00ac9bd54040595c09"
+         },
+         "proof":{
+            "creator":"did:weid:1:0xd068e4d3076c3df7e83920539db7df182ddc5a5b",
+            "signature":"HFHsuUEDAH3qzeJc3qByLyDrdmfL63KI2Eqc/LoMX74CBbciOayP6dAFWtuMQ9n/U+qk2oip/7Tx0ekkWf1NPZc=",
+            "created":"1583151051",
+            "type":"Secp256k1"
+         },
+         "signature":"HFHsuUEDAH3qzeJc3qByLyDrdmfL63KI2Eqc/LoMX74CBbciOayP6dAFWtuMQ9n/U+qk2oip/7Tx0ekkWf1NPZc=",
+         "hash":"0xb679ab84c085dce665dc1672ba6874fcc73dc65d09d1b8d200ca29bce5250df3",
+         "signatureThumbprint":"{\"claim\":\"gender0xe61d9a3d3848fb2cdd9a2ab61e2f21a10ea431275aed628a0557f9dee697c37aid0xdbbf225ee0327127ca047eaeaebd5366ae147155c2854d75d30e337a4fcc6fc1name0x8929153959cc17e50b39a87e7ecd8b282aaf8735115429d3c6539ae16bdabc6c\",\"context\":\"https://github.com/WeBankFinTech/WeIdentity/blob/master/context/v1\",\"cptId\":1021,\"expirationDate\":1614255050,\"id\":\"ba1a2d54-c1c7-4de3-bcc7-e0fe61dce515\",\"issuanceDate\":1583151051,\"issuer\":\"did:weid:1:0xd068e4d3076c3df7e83920539db7df182ddc5a5b\",\"proof\":{\"created\":\"1583151051\",\"creator\":\"did:weid:1:0xd068e4d3076c3df7e83920539db7df182ddc5a5b\",\"signature\":\"HFHsuUEDAH3qzeJc3qByLyDrdmfL63KI2Eqc/LoMX74CBbciOayP6dAFWtuMQ9n/U+qk2oip/7Tx0ekkWf1NPZc=\",\"type\":\"Secp256k1\"}}",
+         "proofType":"Secp256k1"
+      },
+      "disclosure":{
+         "name":1,
+         "id":1,
+         "gender":1
+      },
+      "signature":"HFHsuUEDAH3qzeJc3qByLyDrdmfL63KI2Eqc/LoMX74CBbciOayP6dAFWtuMQ9n/U+qk2oip/7Tx0ekkWf1NPZc=",
+      "hash":"0xb679ab84c085dce665dc1672ba6874fcc73dc65d09d1b8d200ca29bce5250df3",
+      "signatureThumbprint":"{\"claim\":\"gender0xe61d9a3d3848fb2cdd9a2ab61e2f21a10ea431275aed628a0557f9dee697c37aid0xdbbf225ee0327127ca047eaeaebd5366ae147155c2854d75d30e337a4fcc6fc1name0x8929153959cc17e50b39a87e7ecd8b282aaf8735115429d3c6539ae16bdabc6c\",\"context\":\"https://github.com/WeBankFinTech/WeIdentity/blob/master/context/v1\",\"cptId\":1021,\"expirationDate\":1614255050,\"id\":\"ba1a2d54-c1c7-4de3-bcc7-e0fe61dce515\",\"issuanceDate\":1583151051,\"issuer\":\"did:weid:1:0xd068e4d3076c3df7e83920539db7df182ddc5a5b\",\"proof\":{\"created\":\"1583151051\",\"creator\":\"did:weid:1:0xd068e4d3076c3df7e83920539db7df182ddc5a5b\",\"signature\":\"HFHsuUEDAH3qzeJc3qByLyDrdmfL63KI2Eqc/LoMX74CBbciOayP6dAFWtuMQ9n/U+qk2oip/7Tx0ekkWf1NPZc=\",\"type\":\"Secp256k1\"}}"
+   },
+   "errorCode":0,
+   "errorMessage":"success",
+   "transactionInfo":null
+}
+```
