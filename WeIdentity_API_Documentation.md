@@ -112,9 +112,10 @@ Attention: All interface are POST Method for convenience.
 
 ## 3 CPT Operations
 
-** CPT 定义:**
+**CPT 定义:**
 
-Claim Protocol Type,不同的Issuer按业务场景需要，各自定义不同类型数据结构的Claim，各种各样的Claim用不同的CPT来定义。例如我们的比特证书，就是一份 CPT。
+凭证的声明类型 —— 不同的 Issuer 按业务场景需要，各自发行不同类型数据结构的 Claim ，各种各样的 Claim 用不同的 CPT 来定义。例如我们的毕业证书模板，就是一份 CPT。
 
-** CPT Defination:**
+**CPT Definition:**
 
+Claim Protocol Type —— According to different business scenarios, Issuers customize Claims with different data structure, the protocol type of claim is CPT. For example, diploma template.
