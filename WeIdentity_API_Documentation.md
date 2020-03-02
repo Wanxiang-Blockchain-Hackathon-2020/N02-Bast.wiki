@@ -77,6 +77,7 @@
 **Description:** Register as an Authority Issuer.
 
 **Path:** /registerAuthorityIssuer
+
 **Params:** 
 ```
 {
