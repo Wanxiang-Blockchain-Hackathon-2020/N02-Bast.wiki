@@ -1,7 +1,7 @@
 ## Create Weid
 
-**接口描述: ** 内部创建公私钥，并链上注册WeIdentity DID， 并返回公钥、私钥以及WeIdentity DID。
-**Description: ** Create Key pairs and register WeIdentity DID on chain, the response including pubkey, privkey and WeIdentity DID.
+**接口描述:** 内部创建公私钥，并链上注册WeIdentity DID， 并返回公钥、私钥以及WeIdentity DID。
+**Description:** Create Key pairs and register WeIdentity DID on chain, the response including pubkey, privkey and WeIdentity DID.
 
 **Params:** None
 **Successful Response:** 
@@ -24,5 +24,7 @@
 ```
 
 **Attention: ** The WeId in the example is "did:weid:101:0xd613fbc0249f2ce5088ed484fa6b7b51ecb95e24".
+
 ---
+
 
