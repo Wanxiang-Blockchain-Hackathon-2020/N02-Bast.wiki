@@ -1,3 +1,7 @@
+Attention: All interface are POST Method for convenience.
+
+注：便捷起见，所有接口都是 POST。
+
 ## Create Weid
 
 **接口描述:** 内部创建公私钥，并链上注册WeIdentity DID， 并返回公钥、私钥以及WeIdentity DID。
@@ -5,7 +9,9 @@
 **Description:** Create Key pairs and register WeIdentity DID on chain, the response including pubkey, privkey and WeIdentity DID.
 
 **Path:** /createWeId
+
 **Params:** None
+
 **Successful Response:** 
 ```
 {
