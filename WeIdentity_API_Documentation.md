@@ -1,8 +1,10 @@
 ## Create Weid
 
-**接口描述:** 内部创建公私钥，并链上注册WeIdentity DID， 并返回公钥、私钥以及WeIdentity DID。
+**接口描述:** 内部创建公私钥，并链上注册WeIdentity DID， 并返回公钥、私钥以及WeIdentity DID.
+
 **Description:** Create Key pairs and register WeIdentity DID on chain, the response including pubkey, privkey and WeIdentity DID.
 
+**Path:** /createWeId
 **Params:** None
 **Successful Response:** 
 ```
@@ -23,8 +25,52 @@
 }
 ```
 
-**Attention: ** The WeId in the example is "did:weid:101:0xd613fbc0249f2ce5088ed484fa6b7b51ecb95e24".
+**Attention:** The WeId in the example is "did:weid:101:0xd613fbc0249f2ce5088ed484fa6b7b51ecb95e24".
 
 ---
 
+## Get DID
 
+**接口描述:** 根据 WeIdentity DID 查询出 DID 的具体信息。
+
+**Description:** Get details by  DID. 
+**Path:** /getWeId
+**Params:** 
+```
+{
+  "weId": weid
+}
+```
+**Successful Response:** 
+```
+{
+   "result":{
+      "id":"did:weid:1:0xd068e4d3076c3df7e83920539db7df182ddc5a5b",
+      "created":null,
+      "updated":1582785477,
+      "publicKey":[
+         {
+            "id":"did:weid:1:0xd068e4d3076c3df7e83920539db7df182ddc5a5b#keys-0",
+            "type":"Secp256k1",
+            "owner":"did:weid:1:0xd068e4d3076c3df7e83920539db7df182ddc5a5b",
+            "publicKey":"718505172790640333205850120049025443702791120029320034312780536192070120705332890949267038468145117212710796147297688203157489841796439877282289474483922"
+         }
+      ],
+      "authentication":[
+         {
+            "type":"Secp256k1",
+            "publicKey":"did:weid:1:0xd068e4d3076c3df7e83920539db7df182ddc5a5b#keys-0"
+         }
+      ],
+      "service":[
+
+      ]
+   },
+   "errorCode":0,
+   "errorMessage":"success",
+   "transactionInfo":null
+}
+```
+
+---
+```
