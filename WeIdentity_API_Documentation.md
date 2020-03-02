@@ -189,7 +189,7 @@ Credential —— 简称“凭证”，遵循 W3C Verifiable Credential 规范�
 
 Credential —— an object linked to credential in the real world, following the standards of W3C Verifiable Credential. A Credential could includes one or more Claim. such as digital driver's license, digital diploma.
 
-### 3.2 Issue CPT
+### 4.1 Create Credential
 
 **接口描述:** 
 
