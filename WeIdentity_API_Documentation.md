@@ -1,6 +1,6 @@
 ## Create Weid
 
-**接口描述:** 内部创建公私钥，并链上注册WeIdentity DID， 并返回公钥、私钥以及WeIdentity DID.
+**接口描述:** 内部创建公私钥，并链上注册WeIdentity DID， 并返回公钥、私钥以及WeIdentity DID。
 
 **Description:** Create Key pairs and register WeIdentity DID on chain, the response including pubkey, privkey and WeIdentity DID.
 
@@ -27,8 +27,6 @@
 
 **Attention:** The WeId in the example is "did:weid:101:0xd613fbc0249f2ce5088ed484fa6b7b51ecb95e24".
 
----
-
 ## Get DID
 
 **接口描述:** 根据 WeIdentity DID 查询出 DID 的具体信息。
@@ -38,7 +36,7 @@
 **Params:** 
 ```
 {
-  "weId": weid
+  "weId": [weId]
 }
 ```
 **Successful Response:** 
@@ -72,5 +70,32 @@
 }
 ```
 
----
+## Register Authority Issuer
+
+**接口描述:** 注册成为权威机构。
+
+**Description:** Register as an Authority Issuer.
+
+**Path:** /registerAuthorityIssuer
+**Params:** 
+```
+{
+   "issuer": [issuer-weId],
+   "org-id": [org-name],
+   "privkey"(optional): [privkey of Contract Deployer（合约部署者）]
+}
+```
+**Successful Response:** 
+
+```
+{
+   "result":true,
+   "errorCode":0,
+   "errorMessage":"success",
+   "transactionInfo":{
+      "blockNumber":190,
+      "transactionHash":"0x08be9ebefbf15b6cad0bd657c3401f86317e75750c993c3fcc60b8046bd516cd",
+      "transactionIndex":0
+   }
+}
 ```
