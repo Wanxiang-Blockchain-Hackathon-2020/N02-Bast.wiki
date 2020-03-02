@@ -265,3 +265,44 @@ Credential —— an object linked to credential in the real world, following th
    "transactionInfo":null
 }
 ```
+
+### 4.2 Verify Credential（需要优化）
+
+**接口描述:** 验证电子凭证。
+
+**Description:** Verify Credential
+
+**Path:** /verifyCredential
+
+**Example:**
+
+```
+{
+"context":"https://github.com/WeBankFinTech/WeIdentity/blob/master/context/v1",
+"id":"e4f4accd-6026-4fd0-9392-1379ddd4f778",
+"cptId":1189,
+"issuer":"did:weid:101:0xd613fbc0249f2ce5088ed484fa6b7b51ecb95e24",
+"issuanceDate":1564371227764,"expirationDate":1595475227763,
+"claim":{"gender":"F","name":"zhangsan","id":"did:weid:101:0xf36fb2308d36bb94c579f568bdf670743d949deb"},
+"proof":
+{
+"creator":"did:weid:101:0xd613fbc0249f2ce5088ed484fa6b7b51ecb95e24",
+"signature":"G2kD4u4jrnmYbq/oVl9idmTEQzP3a0KEomHGJaVpWzhITIE+dDYSRMyF9TDy+jPANpYRJGg7pGnANM+QeJ9Ba00=",
+"created":"1564371227764",
+"type":"EcdsaSignature"},
+"signature":"G2kD4u4jrnmYbq/oVl9idmTEQzP3a0KEomHGJaVpWzhITIE+dDYSRMyF9TDy+jPANpYRJGg7pGnANM+QeJ9Ba00=",
+"proofType":"EcdsaSignature",
+"disclosure":{"name":1,"id":1,"gender":1}
+}
+```
+
+**Successful Response:**
+
+```
+{
+    "result":true,
+    "errorCode":0,
+    "errorMessage":"success",
+    "transactionInfo":null
+}
+```
