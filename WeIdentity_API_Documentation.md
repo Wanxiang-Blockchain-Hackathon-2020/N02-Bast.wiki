@@ -1,6 +1,6 @@
-Attention: All interface are POST Method for convenience.
-
 注：便捷起见，所有接口都是 POST。
+
+Attention: All interface are POST Method for convenience.
 
 ## 1 WeId Operations
 ### 1.1 Create WeId
