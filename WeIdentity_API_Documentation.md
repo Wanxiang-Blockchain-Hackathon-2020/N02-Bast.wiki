@@ -2,7 +2,8 @@ Attention: All interface are POST Method for convenience.
 
 注：便捷起见，所有接口都是 POST。
 
-## Create Weid
+## 1 WeId Operations
+### 1.1 Create WeId
 
 **接口描述:** 内部创建公私钥，并链上注册WeIdentity DID， 并返回公钥、私钥以及WeIdentity DID。
 
@@ -33,7 +34,7 @@ Attention: All interface are POST Method for convenience.
 
 **Attention:** The WeId in the example is "did:weid:101:0xd613fbc0249f2ce5088ed484fa6b7b51ecb95e24".
 
-## Get DID
+### 1.2 Get WeId
 
 **接口描述:** 根据 WeIdentity DID 查询出 DID 的具体信息。
 
@@ -76,7 +77,9 @@ Attention: All interface are POST Method for convenience.
 }
 ```
 
-## Register Authority Issuer
+## 2 Issuer Operations
+
+### 2.1 Register Authority Issuer
 
 **接口描述:** 注册成为权威机构。
 
@@ -106,3 +109,12 @@ Attention: All interface are POST Method for convenience.
    }
 }
 ```
+
+## 3 CPT Operations
+
+** CPT 定义:**
+
+Claim Protocol Type,不同的Issuer按业务场景需要，各自定义不同类型数据结构的Claim，各种各样的Claim用不同的CPT来定义。例如我们的比特证书，就是一份 CPT。
+
+** CPT Defination:**
+
