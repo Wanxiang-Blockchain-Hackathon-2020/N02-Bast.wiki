@@ -39,7 +39,9 @@ Attention: All interface are POST Method for convenience.
 **接口描述:** 根据 WeIdentity DID 查询出 DID 的具体信息。
 
 **Description:** Get details by  DID. 
+
 **Path:** /getWeId
+
 **Params:** 
 ```
 {
